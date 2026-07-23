@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="classes" name="Failed suite [API Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="classes" name="Reqres User API Tests(failed)">
+    <classes>
+      <class name="tests.GetUserTests">
+        <methods>
+          <include name="testGetSingleUser"/>
+          <include name="testGetUserList"/>
+          <include name="testGetUserNotFound"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.GetUserTests -->
+      <class name="tests.UpdateDeleteUserTests">
+        <methods>
+          <include name="testUpdateUser"/>
+          <include name="testDeleteUser"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.UpdateDeleteUserTests -->
+      <class name="tests.CreateUserTests">
+        <methods>
+          <include name="testCreateUserEmptyPayload"/>
+          <include name="testCreateUserSuccess"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.CreateUserTests -->
+    </classes>
+  </test> <!-- Reqres User API Tests(failed) -->
+</suite> <!-- Failed suite [API Test Suite] -->

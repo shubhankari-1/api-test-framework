@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-23T19:01:13 IST" name="API Test Suite" finished-at="2026-07-23T19:01:19 IST" duration-ms="5793">
+    <groups>
+    </groups>
+    <test started-at="2026-07-23T19:01:13 IST" name="Reqres User API Tests" finished-at="2026-07-23T19:01:19 IST" duration-ms="5793">
+      <class name="tests.CreateUserTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CreateUserTests@185a6e9]" started-at="2026-07-23T19:01:13 IST" name="setup" finished-at="2026-07-23T19:01:14 IST" duration-ms="878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreateUserEmptyPayload()[pri:0, instance:tests.CreateUserTests@185a6e9]" started-at="2026-07-23T19:01:14 IST" name="testCreateUserEmptyPayload" description="Edge case: POST with an empty payload should still respond gracefully" finished-at="2026-07-23T19:01:17 IST" duration-ms="2521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserEmptyPayload -->
+        <test-method signature="testCreateUserSuccess()[pri:0, instance:tests.CreateUserTests@185a6e9]" started-at="2026-07-23T19:01:17 IST" name="testCreateUserSuccess" description="Verify POST /users creates a new user with valid payload" finished-at="2026-07-23T19:01:17 IST" duration-ms="833" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserSuccess -->
+      </class> <!-- tests.CreateUserTests -->
+      <class name="tests.UpdateDeleteUserTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.UpdateDeleteUserTests@6f03482]" started-at="2026-07-23T19:01:17 IST" name="setup" finished-at="2026-07-23T19:01:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testDeleteUser()[pri:0, instance:tests.UpdateDeleteUserTests@6f03482]" started-at="2026-07-23T19:01:17 IST" name="testDeleteUser" description="Verify DELETE /users/{id} removes a user and returns 204" finished-at="2026-07-23T19:01:18 IST" duration-ms="371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+        <test-method signature="testUpdateUser()[pri:0, instance:tests.UpdateDeleteUserTests@6f03482]" started-at="2026-07-23T19:01:18 IST" name="testUpdateUser" description="Verify PUT /users/{id} updates an existing user" finished-at="2026-07-23T19:01:18 IST" duration-ms="424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUser -->
+      </class> <!-- tests.UpdateDeleteUserTests -->
+      <class name="tests.GetUserTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GetUserTests@6743e411]" started-at="2026-07-23T19:01:13 IST" name="setup" finished-at="2026-07-23T19:01:14 IST" duration-ms="878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testGetSingleUser()[pri:0, instance:tests.GetUserTests@6743e411]" started-at="2026-07-23T19:01:14 IST" name="testGetSingleUser" description="Verify GET /users/{id} returns correct single user data" finished-at="2026-07-23T19:01:18 IST" duration-ms="3379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleUser -->
+        <test-method signature="testGetUserList()[pri:0, instance:tests.GetUserTests@6743e411]" started-at="2026-07-23T19:01:18 IST" name="testGetUserList" description="Verify GET /users returns a paginated list with valid structure" finished-at="2026-07-23T19:01:18 IST" duration-ms="758" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserList -->
+        <test-method signature="testGetUserNotFound()[pri:0, instance:tests.GetUserTests@6743e411]" started-at="2026-07-23T19:01:18 IST" name="testGetUserNotFound" description="Edge case: GET a non-existent user should return 404" finished-at="2026-07-23T19:01:19 IST" duration-ms="658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserNotFound -->
+      </class> <!-- tests.GetUserTests -->
+    </test> <!-- Reqres User API Tests -->
+  </suite> <!-- API Test Suite -->
+</testng-results>
